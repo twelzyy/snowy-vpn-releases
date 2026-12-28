@@ -1,6 +1,6 @@
 {
   "version": "1.1.2",
-  "build": 2005,
+  "build": 2006,
   "url": "https://github.com/twelzyy/snowy-vpn-releases/releases/download/v1.1.2/SnowyVPN-App.apk",
   "notes": [
     "Добавлено автоматическое определение «белых списков» на мобильной сети с приоритетным переключением сервера",
